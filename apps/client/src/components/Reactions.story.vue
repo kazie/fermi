@@ -48,7 +48,7 @@ function spam() {
 </script>
 
 <template>
-  <Story title="Reactions (bar + floats)" group="components" :layout="{ type: 'single', iframe: true }">
+  <Story title="Reactions (bar + floats)" group="components" :layout="{ type: 'single' }">
     <Variant v-for="v in ['Phone', 'Big screen']" :key="v" :title="v">
       <div class="page play">
         <div class="tools">

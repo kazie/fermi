@@ -29,7 +29,7 @@ const frozen: FloatingReaction[] = REACTIONS.map((kind, i) => ({
 </script>
 
 <template>
-  <Story title="ReactionLayer" group="components" :layout="{ type: 'single', iframe: true }">
+  <Story title="ReactionLayer" group="components" :layout="{ type: 'single' }">
     <Variant title="Phone (live burst)"
       ><div class="page" style="height: 600px"><ReactionLayer :reactions="reactions" :players="ps" :now="now" /></div
     ></Variant>

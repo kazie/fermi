@@ -45,7 +45,7 @@ onUnmounted(() => clearInterval(check))
 </script>
 
 <template>
-  <Story title="Devices" group="screens" :layout="{ type: 'single', iframe: true }">
+  <Story title="Devices" group="screens" :layout="{ type: 'single' }">
     <Variant v-for="s in screens" :key="s.title" :title="s.title">
       <div class="gallery">
         <figure v-for="d in devices" :key="d.label" class="device">

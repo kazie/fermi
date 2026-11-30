@@ -18,7 +18,7 @@ export default defineConfig({
     defaultColorScheme: 'dark',
   },
   defaultStoryProps: {
-    layout: { type: 'single', iframe: true },
+    layout: { type: 'single' },
   },
   responsivePresets: [
     { label: 'Phone (390)', width: 390, height: 844 },

@@ -29,7 +29,7 @@ const variants: { title: string; text: string; locked?: boolean; lockable?: bool
 </script>
 
 <template>
-  <Story title="AnswerBlock" group="components" :layout="{ type: 'single', iframe: true }">
+  <Story title="AnswerBlock" group="components" :layout="{ type: 'single' }">
     <Variant v-for="v in variants" :key="v.title" :title="v.title" :init-state="() => ({ text: v.text, locked: !!v.locked })">
       <template #default="{ state }">
         <div style="padding: 16px; max-width: 760px">
