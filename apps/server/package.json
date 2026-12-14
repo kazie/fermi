@@ -11,7 +11,7 @@
     "@fermi/shared": "workspace:*",
     "@hono/node-server": "^2.1.11",
     "hono": "^4.13.23",
-    "ws": "^8.23.0",
+    "ws": "^8.23.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
