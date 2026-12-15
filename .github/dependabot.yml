@@ -14,6 +14,11 @@ updates:
       npm:
         patterns: ['*']
         update-types: [minor, patch]
+    ignore:
+      # TS 7.0 (the Go compiler) ships no compiler API, which vue-tsc and typescript-eslint need; it returns in 7.1.
+      # The range lapses by itself once 7.1.0 is out: its PR stays red until both tools have releases that support 7.
+      - dependency-name: typescript
+        versions: ['7.0.x']
 
   # FerMEANie's voice worker (apps/server/voice/uv.lock). Monthly; the packages that shape how she sounds come in one
   # PR of their own: listen before merging (play a game, or audition), as merging re-renders every clip.
