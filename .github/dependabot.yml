@@ -10,6 +10,10 @@ updates:
       day: monday
     open-pull-requests-limit: 10
     versioning-strategy: increase
+    # Also update indirect (transitive) dependencies, not only those the manifest names: the whole lockfile
+    # stays current, security fixes included.
+    allow:
+      - dependency-type: all
     groups:
       npm:
         patterns: ['*']
@@ -26,6 +30,10 @@ updates:
     directory: /apps/server/voice
     schedule:
       interval: monthly
+    # Also update indirect (transitive) dependencies, not only those the manifest names: the whole lockfile
+    # stays current, security fixes included.
+    allow:
+      - dependency-type: all
     labels: [dependencies, voice]
     groups:
       voice-engine:
