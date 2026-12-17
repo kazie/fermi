@@ -1,7 +1,7 @@
 # One container: the Node server serves the built client, the websocket and the admin API.
 # SQLite (and FerMEANie's voice clips, if on) live on the /data volume.
 # uv runs FerMEANie's voice worker; a FROM line, so Dependabot keeps the version current
-FROM ghcr.io/astral-sh/uv:0.13.16@sha256:492bbd8e3e2c99944a4c1d7b27710e89394d969552b744997797029223094c09 AS uv
+FROM ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f AS uv
 
 # Full version and digest: each Node release then comes as a Dependabot patch PR, and a rebuild never reuses a
 # stale cached image.
