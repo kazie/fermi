@@ -643,8 +643,8 @@ packages:
   '@histoire/app@1.0.0-beta.6':
     resolution: {integrity: sha512-C1KBJZkR2ZT5F04cHAvELAzDTcj9mohHVCyHx9SkyLTLYFdMKJb1vJOUJK/BcjanzMy3nL45yQxXWYWWhoohdQ==}
 
-  '@histoire/cli@1.0.0-beta.6':
-    resolution: {integrity: sha512-coVn9hJWPGOpsuYbwXkHvRk1bOvPikJzs0RPsBaYfLEizNl5RnWWlvlxal9LqSYcmgi4cFWlDk13Hjq+CT4+og==}
+  '@histoire/cli@1.0.0-beta.7':
+    resolution: {integrity: sha512-/shXWIC/6IU3eyDX5yw0kP/L1t4rMCwKCq1jXuv27njju+Xct/Q5pgbHdeA/dXM4CmhJSzYlI1J1rRUGq+qySA==}
     engines: {node: '>=22.12.0'}
 
   '@histoire/controls@1.0.0-beta.6':
@@ -657,6 +657,10 @@ packages:
 
   '@histoire/dev-proxy@1.0.0-beta.6':
     resolution: {integrity: sha512-nogRI+IZ2Q7YNNf+qJ+FpSiDoTtzKV1aiYs9vbHuO/cir0LCTBe77f0OaAEjWqMp+E7k0W6eyx+NzjSrOnnZEA==}
+    engines: {node: '>=22.12.0'}
+
+  '@histoire/dev-proxy@1.0.0-beta.7':
+    resolution: {integrity: sha512-XAUhy3SupzdTwQG0dc9gR/MQUxNBYRwyCtlD7NyEd9FG9Nh9ftKqzs85VvHlyTaB3sZuPVlFhzjcjWtNeOD/MQ==}
     engines: {node: '>=22.12.0'}
 
   '@histoire/plugin-kit@1.0.0-beta.6':
@@ -684,6 +688,9 @@ packages:
 
   '@histoire/protocol@1.0.0-beta.6':
     resolution: {integrity: sha512-SmodcBRZHfQSPxO90UIQQEk0AjYW5fDTKXFVi3G/g77lL4hFY9hwn7rWPEb+AVN6zUkdlqcfOCpnmgB/mWfBBA==}
+
+  '@histoire/protocol@1.0.0-beta.7':
+    resolution: {integrity: sha512-TfRXCiQefpxyMZXpQYHOT9qbjHF8l5mXIN7/V8QDpX4cCwifao+Qywyv3YM1/T9JhkxWzf6gnnxmpr9E/TSJsQ==}
 
   '@histoire/sdk@1.0.0-beta.6':
     resolution: {integrity: sha512-H0Kqivqb6zUUBBus49owFhT0SH4mHvHm5qMJafdSFguQIl7O3hxw6bpIvfaF12DBLHAfDJYVQSV8LPUMShLFLw==}
@@ -3392,10 +3399,10 @@ snapshots:
       - vite
       - vue
 
-  '@histoire/cli@1.0.0-beta.6':
+  '@histoire/cli@1.0.0-beta.7':
     dependencies:
-      '@histoire/dev-proxy': 1.0.0-beta.6
-      '@histoire/protocol': 1.0.0-beta.6
+      '@histoire/dev-proxy': 1.0.0-beta.7
+      '@histoire/protocol': 1.0.0-beta.7
       sade: 1.8.1
       uqr: 0.1.3
 
@@ -3421,6 +3428,12 @@ snapshots:
       - vite
 
   '@histoire/dev-proxy@1.0.0-beta.6':
+    dependencies:
+      chokidar: 4.0.3
+      httpxy: 0.1.7
+      open: 10.2.0
+
+  '@histoire/dev-proxy@1.0.0-beta.7':
     dependencies:
       chokidar: 4.0.3
       httpxy: 0.1.7
@@ -3452,6 +3465,8 @@ snapshots:
       - vite
 
   '@histoire/protocol@1.0.0-beta.6': {}
+
+  '@histoire/protocol@1.0.0-beta.7': {}
 
   '@histoire/sdk@1.0.0-beta.6':
     dependencies:
@@ -4694,7 +4709,7 @@ snapshots:
       '@agentclientprotocol/sdk': 1.9.0(zod@4.6.5)
       '@akryum/tinypool': 0.3.1
       '@histoire/app': 1.0.0-beta.6(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
-      '@histoire/cli': 1.0.0-beta.6
+      '@histoire/cli': 1.0.0-beta.7
       '@histoire/controls': 1.0.0-beta.6(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
       '@histoire/dev-proxy': 1.0.0-beta.6
       '@histoire/protocol': 1.0.0-beta.6
