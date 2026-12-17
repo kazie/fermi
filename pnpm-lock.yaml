@@ -685,8 +685,11 @@ packages:
   '@histoire/protocol@1.0.0-beta.6':
     resolution: {integrity: sha512-SmodcBRZHfQSPxO90UIQQEk0AjYW5fDTKXFVi3G/g77lL4hFY9hwn7rWPEb+AVN6zUkdlqcfOCpnmgB/mWfBBA==}
 
-  '@histoire/sdk@1.0.0-beta.6':
-    resolution: {integrity: sha512-H0Kqivqb6zUUBBus49owFhT0SH4mHvHm5qMJafdSFguQIl7O3hxw6bpIvfaF12DBLHAfDJYVQSV8LPUMShLFLw==}
+  '@histoire/protocol@1.0.0-beta.7':
+    resolution: {integrity: sha512-TfRXCiQefpxyMZXpQYHOT9qbjHF8l5mXIN7/V8QDpX4cCwifao+Qywyv3YM1/T9JhkxWzf6gnnxmpr9E/TSJsQ==}
+
+  '@histoire/sdk@1.0.0-beta.7':
+    resolution: {integrity: sha512-1IEWPngbS3KM9F2vW/cnEiL8MlNy16EUoAXzKlIhiIBAkAzI+16Pj2DPLsbmqbE3RXAA6kagWfmlEM0QjeIBQA==}
 
   '@histoire/shared@1.0.0-beta.6':
     resolution: {integrity: sha512-ks3QRTlsAHnaZwXz0V/Mr+pTFiyTRnCudz9aC5m8ywezbiK/w9dPB3Gu4OIFLtWWGBkBjQD8VRQ46D/ln1Eh0w==}
@@ -3376,7 +3379,7 @@ snapshots:
       '@histoire/controls': 1.0.0-beta.6(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
       '@histoire/plugin-kit': 1.0.0-beta.6(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
       '@histoire/protocol': 1.0.0-beta.6
-      '@histoire/sdk': 1.0.0-beta.6
+      '@histoire/sdk': 1.0.0-beta.7
       '@histoire/shared': 1.0.0-beta.6(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0))
       '@histoire/vendors': 1.0.0-beta.6
       '@histoire/vue': 1.0.0-beta.6(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
@@ -3453,9 +3456,11 @@ snapshots:
 
   '@histoire/protocol@1.0.0-beta.6': {}
 
-  '@histoire/sdk@1.0.0-beta.6':
+  '@histoire/protocol@1.0.0-beta.7': {}
+
+  '@histoire/sdk@1.0.0-beta.7':
     dependencies:
-      '@histoire/protocol': 1.0.0-beta.6
+      '@histoire/protocol': 1.0.0-beta.7
 
   '@histoire/shared@1.0.0-beta.6(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0))':
     dependencies:
@@ -3475,7 +3480,7 @@ snapshots:
       '@histoire/controls': 1.0.0-beta.6(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
       '@histoire/plugin-kit': 1.0.0-beta.6(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
       '@histoire/protocol': 1.0.0-beta.6
-      '@histoire/sdk': 1.0.0-beta.6
+      '@histoire/sdk': 1.0.0-beta.7
       '@iconify/vue': 4.3.0(vue@3.5.47(typescript@6.0.3))
       dompurify: 3.5.1
       floating-vue: 5.2.2(vue@3.5.47(typescript@6.0.3))
