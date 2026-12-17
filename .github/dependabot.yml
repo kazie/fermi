@@ -60,9 +60,10 @@ updates:
 
   - package-ecosystem: docker
     directory: /
+    # Daily, so a fixed base image (a Node or Go security release) arrives within a day; a PR opens only when
+    # something is new.
     schedule:
-      interval: weekly
-      day: monday
+      interval: daily
     ignore:
       # The Node major is a deliberate choice (engines >=26); bump it by hand.
       - dependency-name: node
