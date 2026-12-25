@@ -10,6 +10,10 @@ updates:
       day: monday
     open-pull-requests-limit: 10
     versioning-strategy: increase
+    # pnpm refuses versions published less than a day ago (minimumReleaseAge), so a PR opened on release day fails
+    # CI. Wait a little before proposing one. Security updates skip the cooldown.
+    cooldown:
+      default-days: 2
     # Also update indirect (transitive) dependencies, not only those the manifest names: the whole lockfile
     # stays current, security fixes included.
     allow:
