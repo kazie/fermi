@@ -4,17 +4,18 @@ packages:
 allowBuilds:
   esbuild: true
   msw: true
-# Security fixes for versions that upstream packages pin. Each names its parent, so it goes when the parent moves on.
+# Security fixes for versions that upstream packages pin. Each names the parent version it was needed for,
+# so a newer parent gets its own choice again.
 overrides:
-  'histoire>cross-spawn': ^7.1.2
-  'histoire>tar': ^8.0.2
-  'histoire>zod': ^4.6.6
-  'histoire>esbuild': ^0.28.1
-  'histoire>@modelcontextprotocol/server': ^2.3.0
-  '@modelcontextprotocol/node>@hono/node-server': ^2.1.3
-  'js-beautify>glob': ^14.0.6
-  'editorconfig>minimatch': ^11.0.10
+  'histoire@1.0.0-beta.7>cross-spawn': ^7.1.2
+  'histoire@1.0.0-beta.7>tar': ^8.0.2
+  'histoire@1.0.0-beta.7>zod': ^4.6.6
+  'histoire@1.0.0-beta.7>esbuild': ^0.28.1
+  'histoire@1.0.0-beta.7>@modelcontextprotocol/server': ^2.3.0
+  '@modelcontextprotocol/node@2.1.0>@hono/node-server': ^2.1.3
+  'js-beautify@2.0.3>glob': ^14.0.6
+  'editorconfig@3.0.2>minimatch': ^11.0.10
 # histoire's MCP transport asks for hono 4; let it share the server's hono 5.
 peerDependencyRules:
   allowedVersions:
-    '@modelcontextprotocol/node>hono': '5'
+    '@modelcontextprotocol/node@2.1.0>hono': '5'
