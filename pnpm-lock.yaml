@@ -269,10 +269,10 @@ importers:
         version: link:../../packages/shared
       '@hono/node-server':
         specifier: ^2.1.13
-        version: 2.1.13(hono@5.0.3)
+        version: 2.1.13(hono@5.0.5)
       hono:
         specifier: ^5.0.3
-        version: 5.0.3
+        version: 5.0.5
       ws:
         specifier: ^8.23.3
         version: 8.23.3
@@ -1951,8 +1951,8 @@ packages:
     resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
-  hono@5.0.3:
-    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+  hono@5.0.5:
+    resolution: {integrity: sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==}
     engines: {node: '>=22.12.0'}
 
   hookable@5.5.3:
@@ -3498,9 +3498,9 @@ snapshots:
     dependencies:
       hono: 4.13.23
 
-  '@hono/node-server@2.1.13(hono@5.0.3)':
+  '@hono/node-server@2.1.13(hono@5.0.5)':
     dependencies:
-      hono: 5.0.3
+      hono: 5.0.5
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -4776,7 +4776,7 @@ snapshots:
 
   hono@4.13.23: {}
 
-  hono@5.0.3: {}
+  hono@5.0.5: {}
 
   hookable@5.5.3: {}
 
