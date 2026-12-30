@@ -2570,8 +2570,8 @@ packages:
     resolution: {integrity: sha512-yEFYrVhod+hdNyx7g5Bnkkb0G6si8HJurOoOEgC8B/O0uXLHlaey/65KRv6cuWBNhBgHKAROVpc7QyYqE5gFng==}
     engines: {node: '>=20'}
 
-  tar@8.2.0:
-    resolution: {integrity: sha512-vxGfN5kBxjZVoLlDE+kbbPdhK1rwJNuY4mnltxJwXEaaxm4lxL6NfAmPdZtfPfSFnzfx61PRypIhthZrjI+U8g==}
+  tar@8.2.3:
+    resolution: {integrity: sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==}
     engines: {node: '>=22'}
 
   tinybench@6.2.6:
@@ -4582,7 +4582,7 @@ snapshots:
       semver: 7.8.6
       shiki: 3.23.0
       sirv: 3.0.2
-      tar: 8.2.0
+      tar: 8.2.3
       vite: 8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)
       vite-node: 6.0.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)
       yauzl: 3.4.0
@@ -5259,7 +5259,7 @@ snapshots:
 
   tagged-tag@1.0.0: {}
 
-  tar@8.2.0: {}
+  tar@8.2.3: {}
 
   tinybench@6.2.6: {}
 
